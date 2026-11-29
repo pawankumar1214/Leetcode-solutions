@@ -14,3 +14,4 @@ class Solution:
         i, j = mismatches
 
         return s1[i] == s2[j] and s1[j] == s2[i]
+# end
