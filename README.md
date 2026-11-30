@@ -88,6 +88,7 @@
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1844-replace-all-digits-with-characters](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1859-sorting-the-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 ## String Matching
 |  |
 | ------- |
@@ -117,6 +118,7 @@
 | [1030-matrix-cells-in-distance-order](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1030-matrix-cells-in-distance-order) |
 | [1051-height-checker](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1122-relative-sort-array) |
+| [1859-sorting-the-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 ## Quicksort
 |  |
 | ------- |
@@ -144,6 +146,7 @@
 | ------- |
 | [1051-height-checker](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1122-relative-sort-array) |
+| [1859-sorting-the-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1859-sorting-the-sentence) |
 ## Matrix
 |  |
 | ------- |
