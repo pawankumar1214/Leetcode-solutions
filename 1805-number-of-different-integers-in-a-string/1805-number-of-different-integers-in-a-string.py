@@ -15,3 +15,6 @@ class Solution:
             unique_numbers.add(int(current_number))
         
         return len(unique_numbers)
+
+
+        
