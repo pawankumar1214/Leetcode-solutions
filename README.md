@@ -87,6 +87,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1773-count-items-matching-a-rule) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
+| [1844-replace-all-digits-with-characters](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## String Matching
 |  |
 | ------- |
