@@ -99,6 +99,7 @@
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1903-largest-odd-number-in-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## String Matching
 |  |
 | ------- |
@@ -153,6 +154,7 @@
 | [1704-determine-if-string-halves-are-alike](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -183,6 +185,7 @@
 | [1805-number-of-different-integers-in-a-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 ## Stack
 |  |
 | ------- |
