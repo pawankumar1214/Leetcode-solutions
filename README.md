@@ -98,6 +98,7 @@
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1903-largest-odd-number-in-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 ## String Matching
 |  |
 | ------- |
@@ -181,6 +182,7 @@
 | [1796-second-largest-digit-in-a-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1805-number-of-different-integers-in-a-string) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 ## Stack
 |  |
 | ------- |
