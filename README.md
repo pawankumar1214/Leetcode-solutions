@@ -102,6 +102,7 @@
 | [1935-maximum-number-of-words-you-can-type](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [1957-delete-characters-to-make-fancy-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1957-delete-characters-to-make-fancy-string) |
 ## String Matching
 |  |
 | ------- |
