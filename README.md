@@ -105,6 +105,7 @@
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 ## String Matching
 |  |
 | ------- |
@@ -128,6 +129,7 @@
 | [1221-split-a-string-in-balanced-strings](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1736-latest-time-by-replacing-hidden-digits](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1736-latest-time-by-replacing-hidden-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
+| [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 ## Sorting
 |  |
 | ------- |
