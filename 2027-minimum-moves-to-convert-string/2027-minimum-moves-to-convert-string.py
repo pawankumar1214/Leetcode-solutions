@@ -10,4 +10,5 @@ class Solution:
                 moves += 1
                 i += 3
         return moves
+
 # end
