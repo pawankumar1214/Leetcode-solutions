@@ -109,6 +109,7 @@
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2027-minimum-moves-to-convert-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2027-minimum-moves-to-convert-string) |
+| [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 ## String Matching
 |  |
 | ------- |
