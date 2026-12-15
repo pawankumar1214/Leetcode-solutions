@@ -9,3 +9,5 @@ class Solution:
                     return False
                 prev = num
         return True
+
+# end
