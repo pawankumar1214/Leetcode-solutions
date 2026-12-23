@@ -10,5 +10,5 @@ class Solution:
                 prev = num
         return True
 
-# end
 
+# end
