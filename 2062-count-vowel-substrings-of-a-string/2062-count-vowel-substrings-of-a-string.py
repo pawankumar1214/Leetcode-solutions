@@ -7,7 +7,6 @@ class Solution:
             freq = {}
 
             for right in range(len(word)):
-
                 if word[right] not in vowels:
                     freq.clear()
                     left = right + 1
