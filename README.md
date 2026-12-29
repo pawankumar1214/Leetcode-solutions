@@ -24,6 +24,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Math
 |  |
 | ------- |
@@ -116,6 +117,7 @@
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2103-rings-and-rods](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2103-rings-and-rods) |
+| [2114-maximum-number-of-words-found-in-sentences](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## String Matching
 |  |
 | ------- |
