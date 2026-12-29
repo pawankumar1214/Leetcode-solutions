@@ -110,6 +110,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2027-minimum-moves-to-convert-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2027-minimum-moves-to-convert-string) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [2047-number-of-valid-words-in-a-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2047-number-of-valid-words-in-a-sentence) |
 ## String Matching
 |  |
 | ------- |
