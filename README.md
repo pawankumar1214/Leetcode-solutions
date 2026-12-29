@@ -23,6 +23,7 @@
 | [1816-truncate-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1816-truncate-sentence) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Math
 |  |
 | ------- |
@@ -113,6 +114,7 @@
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2047-number-of-valid-words-in-a-sentence) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## String Matching
 |  |
 | ------- |
@@ -172,6 +174,7 @@
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -206,6 +209,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Stack
 |  |
 | ------- |
