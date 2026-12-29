@@ -111,6 +111,7 @@
 | [2027-minimum-moves-to-convert-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2027-minimum-moves-to-convert-string) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2047-number-of-valid-words-in-a-sentence](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2047-number-of-valid-words-in-a-sentence) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 ## String Matching
 |  |
 | ------- |
@@ -201,6 +202,7 @@
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/pawankumar1214/Leetcode-solutions/tree/master/2062-count-vowel-substrings-of-a-string) |
 ## Stack
 |  |
 | ------- |
